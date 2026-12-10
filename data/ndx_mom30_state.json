@@ -1,7 +1,7 @@
 {
   "version": "NDX-MOM30-v1.0",
   "baseline_date": "2026-10-09",
-  "latest_snapshot_date": "2026-12-08",
+  "latest_snapshot_date": "2026-12-09",
   "constituents": [
     "AAPL",
     "ABNB",
