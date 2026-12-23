@@ -4,9 +4,9 @@
   "research_version": "NDX-MOM30-v1.0",
   "ndx": {
     "display_value": "101只",
-    "note": "Nasdaq 官方 NDX 成分快照：2026-12-21",
+    "note": "Nasdaq 官方 NDX 成分快照：2026-12-22",
     "constituent_count": 101,
-    "snapshot_date": "2026-12-21",
+    "snapshot_date": "2026-12-22",
     "baseline_date": "2026-12-21"
   },
   "mom30": {
