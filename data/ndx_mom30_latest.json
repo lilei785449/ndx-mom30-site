@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "research_version": "NDX-MOM30-v1.0",
   "ndx": {
     "display_value": "101只",
-    "note": "Nasdaq 官方 NDX 成分快照：2026-12-24",
+    "note": "Nasdaq 官方 NDX 成分快照：2026-12-28",
     "constituent_count": 101,
-    "snapshot_date": "2026-12-24",
+    "snapshot_date": "2026-12-28",
     "baseline_date": "2026-12-21"
   },
   "mom30": {
@@ -14,249 +14,249 @@
     "note": "本轮统一从 2026-12-21 开盘归零",
     "top_n": 30,
     "leader": "MSTR",
-    "leader_return_pct": 12.5918,
-    "latest_price_date": "2026-12-24"
+    "leader_return_pct": 8.6622,
+    "latest_price_date": "2026-12-28"
   },
   "top30": [
     {
       "rank": 1,
       "ticker": "MSTR",
-      "return_pct": 12.5918,
-      "last_close": 65.9,
-      "last_date": "2026-12-24",
+      "return_pct": 8.6622,
+      "last_close": 63.6,
+      "last_date": "2026-12-28",
       "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AMSTR&interval=240"
     },
     {
       "rank": 2,
-      "ticker": "SHOP",
-      "return_pct": 7.843,
-      "last_close": 179.99,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ASHOP&interval=240"
+      "ticker": "GILD",
+      "return_pct": 7.3582,
+      "last_close": 165.6,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AGILD&interval=240"
     },
     {
       "rank": 3,
-      "ticker": "NFLX",
-      "return_pct": 5.9955,
-      "last_close": 65.59,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ANFLX&interval=240"
+      "ticker": "CPRT",
+      "return_pct": 5.1393,
+      "last_close": 33.96,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ACPRT&interval=240"
     },
     {
       "rank": 4,
       "ticker": "GM",
-      "return_pct": 5.9034,
-      "last_close": 91.67,
-      "last_date": "2026-12-24",
+      "return_pct": 4.933,
+      "last_close": 90.83,
+      "last_date": "2026-12-28",
       "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AGM&interval=240"
     },
     {
       "rank": 5,
-      "ticker": "GILD",
-      "return_pct": 5.8865,
-      "last_close": 163.33,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AGILD&interval=240"
+      "ticker": "SHOP",
+      "return_pct": 4.8952,
+      "last_close": 175.07,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ASHOP&interval=240"
     },
     {
       "rank": 6,
-      "ticker": "CPRT",
-      "return_pct": 5.6966,
-      "last_close": 34.14,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ACPRT&interval=240"
-    },
-    {
-      "rank": 7,
-      "ticker": "TMUS",
-      "return_pct": 5.2731,
-      "last_close": 172.89,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ATMUS&interval=240"
-    },
-    {
-      "rank": 8,
-      "ticker": "ISRG",
-      "return_pct": 4.8517,
-      "last_close": 438.28,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AISRG&interval=240"
-    },
-    {
-      "rank": 9,
-      "ticker": "MELI",
-      "return_pct": 4.4539,
-      "last_close": 1529.8,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AMELI&interval=240"
-    },
-    {
-      "rank": 10,
-      "ticker": "FTNT",
-      "return_pct": 4.4489,
-      "last_close": 202.14,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AFTNT&interval=240"
-    },
-    {
-      "rank": 11,
-      "ticker": "ANT",
-      "return_pct": 4.3106,
-      "last_close": 157.05,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AANT&interval=240"
-    },
-    {
-      "rank": 12,
-      "ticker": "PCAR",
-      "return_pct": 3.9841,
-      "last_close": 107.53,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3APCAR&interval=240"
-    },
-    {
-      "rank": 13,
-      "ticker": "CSX",
-      "return_pct": 3.9689,
-      "last_close": 49.51,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ACSX&interval=240"
-    },
-    {
-      "rank": 14,
       "ticker": "ORLY",
-      "return_pct": 3.6767,
-      "last_close": 89.67,
-      "last_date": "2026-12-24",
+      "return_pct": 4.7867,
+      "last_close": 90.63,
+      "last_date": "2026-12-28",
       "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AORLY&interval=240"
     },
     {
-      "rank": 15,
-      "ticker": "DASH",
-      "return_pct": 3.5139,
-      "last_close": 177.34,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ADASH&interval=240"
+      "rank": 7,
+      "ticker": "FTNT",
+      "return_pct": 4.7848,
+      "last_close": 202.79,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AFTNT&interval=240"
     },
     {
-      "rank": 16,
-      "ticker": "PYPL",
-      "return_pct": 3.4564,
-      "last_close": 57.17,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3APYPL&interval=240"
+      "rank": 8,
+      "ticker": "CSX",
+      "return_pct": 4.6199,
+      "last_close": 49.82,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ACSX&interval=240"
     },
     {
-      "rank": 17,
+      "rank": 9,
+      "ticker": "ISRG",
+      "return_pct": 4.4019,
+      "last_close": 436.4,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AISRG&interval=240"
+    },
+    {
+      "rank": 10,
+      "ticker": "NFLX",
+      "return_pct": 4.3956,
+      "last_close": 64.6,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ANFLX&interval=240"
+    },
+    {
+      "rank": 11,
+      "ticker": "TMUS",
+      "return_pct": 4.2745,
+      "last_close": 171.25,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ATMUS&interval=240"
+    },
+    {
+      "rank": 12,
       "ticker": "PAYX",
-      "return_pct": 3.312,
-      "last_close": 112.92,
-      "last_date": "2026-12-24",
+      "return_pct": 4.2269,
+      "last_close": 113.92,
+      "last_date": "2026-12-28",
       "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3APAYX&interval=240"
     },
     {
-      "rank": 18,
-      "ticker": "XEL",
-      "return_pct": 3.2432,
-      "last_close": 80.22,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AXEL&interval=240"
+      "rank": 13,
+      "ticker": "PCAR",
+      "return_pct": 3.9164,
+      "last_close": 107.46,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3APCAR&interval=240"
     },
     {
-      "rank": 19,
-      "ticker": "HON",
-      "return_pct": 3.177,
-      "last_close": 234.48,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AHON&interval=240"
-    },
-    {
-      "rank": 20,
+      "rank": 14,
       "ticker": "CMCSA",
-      "return_pct": 3.1674,
-      "last_close": 27.36,
-      "last_date": "2026-12-24",
+      "return_pct": 3.8084,
+      "last_close": 27.53,
+      "last_date": "2026-12-28",
       "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ACMCSA&interval=240"
     },
     {
-      "rank": 21,
-      "ticker": "MRNA",
-      "return_pct": 3.0353,
-      "last_close": 250.86,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AMRNA&interval=240"
+      "rank": 15,
+      "ticker": "SBUX",
+      "return_pct": 3.6905,
+      "last_close": 107.89,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ASBUX&interval=240"
     },
     {
-      "rank": 22,
-      "ticker": "FER",
-      "return_pct": 2.8914,
-      "last_close": 62.63,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AFER&interval=240"
+      "rank": 16,
+      "ticker": "MELI",
+      "return_pct": 3.4836,
+      "last_close": 1515.59,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AMELI&interval=240"
     },
     {
-      "rank": 23,
-      "ticker": "AEP",
-      "return_pct": 2.8402,
-      "last_close": 126.73,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AAEP&interval=240"
-    },
-    {
-      "rank": 24,
-      "ticker": "AAPL",
-      "return_pct": 2.8168,
-      "last_close": 345.67,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AAAPL&interval=240"
-    },
-    {
-      "rank": 25,
-      "ticker": "IDXX",
-      "return_pct": 2.7709,
-      "last_close": 732.14,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AIDXX&interval=240"
-    },
-    {
-      "rank": 26,
-      "ticker": "BKR",
-      "return_pct": 2.7141,
-      "last_close": 48.82,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ABKR&interval=240"
-    },
-    {
-      "rank": 27,
+      "rank": 17,
       "ticker": "MDLZ",
-      "return_pct": 2.684,
-      "last_close": 63.89,
-      "last_date": "2026-12-24",
+      "return_pct": 3.3751,
+      "last_close": 64.32,
+      "last_date": "2026-12-28",
       "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AMDLZ&interval=240"
     },
     {
-      "rank": 28,
+      "rank": 18,
+      "ticker": "HON",
+      "return_pct": 3.3618,
+      "last_close": 234.9,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AHON&interval=240"
+    },
+    {
+      "rank": 19,
+      "ticker": "XEL",
+      "return_pct": 3.2601,
+      "last_close": 79.64,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AXEL&interval=240"
+    },
+    {
+      "rank": 20,
+      "ticker": "AEP",
+      "return_pct": 2.9782,
+      "last_close": 126.9,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AAEP&interval=240"
+    },
+    {
+      "rank": 21,
+      "ticker": "LIN",
+      "return_pct": 2.877,
+      "last_close": 510.27,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ALIN&interval=240"
+    },
+    {
+      "rank": 22,
+      "ticker": "ADP",
+      "return_pct": 2.8412,
+      "last_close": 319.25,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AADP&interval=240"
+    },
+    {
+      "rank": 23,
+      "ticker": "PYPL",
+      "return_pct": 2.8049,
+      "last_close": 56.81,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3APYPL&interval=240"
+    },
+    {
+      "rank": 24,
+      "ticker": "GEHC",
+      "return_pct": 2.7607,
+      "last_close": 80.4,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AGEHC&interval=240"
+    },
+    {
+      "rank": 25,
+      "ticker": "FER",
+      "return_pct": 2.7271,
+      "last_close": 62.53,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AFER&interval=240"
+    },
+    {
+      "rank": 26,
       "ticker": "FANG",
-      "return_pct": 2.5859,
-      "last_close": 174.95,
-      "last_date": "2026-12-24",
+      "return_pct": 2.6211,
+      "last_close": 175.01,
+      "last_date": "2026-12-28",
       "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AFANG&interval=240"
     },
     {
+      "rank": 27,
+      "ticker": "AVGO",
+      "return_pct": 2.618,
+      "last_close": 404.12,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AAVGO&interval=240"
+    },
+    {
+      "rank": 28,
+      "ticker": "IDXX",
+      "return_pct": 2.4846,
+      "last_close": 730.1,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AIDXX&interval=240"
+    },
+    {
       "rank": 29,
-      "ticker": "WMT",
-      "return_pct": 2.5238,
-      "last_close": 124.71,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AWMT&interval=240"
+      "ticker": "BKR",
+      "return_pct": 2.4406,
+      "last_close": 48.69,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ABKR&interval=240"
     },
     {
       "rank": 30,
-      "ticker": "SBUX",
-      "return_pct": 2.5084,
-      "last_close": 106.66,
-      "last_date": "2026-12-24",
-      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3ASBUX&interval=240"
+      "ticker": "ANT",
+      "return_pct": 2.3911,
+      "last_close": 154.16,
+      "last_date": "2026-12-28",
+      "tradingview_4h_url": "https://www.tradingview.com/chart/?symbol=NASDAQ%3AANT&interval=240"
     }
   ],
   "method": {
